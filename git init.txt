@@ -1,0 +1,11 @@
+git init
+git add -A
+git commit -m "init repo"
+-----------GITHUB---------
+git remote add origin <url>
+git branch -M master
+git push -u origin master
+--------------------------
+git status
+git log
+git reset --hard <commit id>
